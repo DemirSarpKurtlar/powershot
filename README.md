@@ -8,12 +8,14 @@
 
 **Ücretsiz · Windows 10 ve 11 · İnternetten arkadaşlarınla oynanır**
 
+📱 Telefondan mı bakıyorsun? PowerShot bilgisayar oyunu, bu sayfayı **bilgisayarında** aç.
+
 </div>
 
 ## Nasıl kurulur?
 
 1. Yukarıdaki sarı düğmeye bas, küçük bir dosya iner.
-2. Dosyayı aç. Oyun kendisi iner (138 MB).
+2. Dosyayı aç. Oyun kendisi iner (yaklaşık 140 MB).
 3. **OYNA**'ya bas!
 
 > **Windows "Bilgisayarınızı korudu" derse:** **Ek bilgi**'ye, sonra **Yine de çalıştır**'a bas. Oyun yeni olduğu için Windows onu henüz tanımıyor.
